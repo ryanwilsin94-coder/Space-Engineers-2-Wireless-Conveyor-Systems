@@ -21,12 +21,16 @@ save you care about first.
 
 Use the Windows release package. The repository source archive is for developers. [Gameplay acceptance](docs/ACCEPTANCE.md) is complete. Keep this package private pending clean-PC testing and redistribution clarification. See the [release notes](RELEASE_NOTES.md), [clean-PC checklist](docs/CLEAN-PC.md) and [build instructions](docs/BUILD.md).
 
-1. Exit SE2 and extract the entire ZIP. Open **Setup.cmd**, then choose **1** to install or **2** to update an earlier installation.
-2. Run **launch.cmd**. Approve the Steam launch prompt only if you trust the package.
-3. Enable **Wireless Conveyor Systems** in the world's Mods menu. Some existing installations still display **WCS10Lab**. Both names identify the same project.
-4. Search **WCS** in the G menu. Place a powered transmitter on each of two separate grids within 20 m. Connect each rear port to compatible cargo.
-5. Enable wireless in both WCS terminals. Select **Send** on one and **Receive** on the other. Keep **Default** as the network on both. Click **Apply** on each block.
-6. Put a small batch of ore in the sending cargo. Check the peer names, distance, transfer rate and receiving cargo.
+Installation
+1. Download the latest WCS release ZIP.
+2. Extract the entire ZIP into a folder.
+3. Double-click launch.cmd.
+4. Enable Wireless Conveyor Systems in your world's Mods menu.
+WCS automatically installs the required files on first launch. No developer tools or separate installation steps are required.
+Updating
+Close SE2, extract the new release and run Setup.cmd. Select 2 – Update.
+Uninstalling
+Close SE2, run Setup.cmd and select 3 – Uninstall.
 
 ## Choose a transmitter
 
